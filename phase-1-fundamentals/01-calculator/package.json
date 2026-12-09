@@ -1,0 +1,13 @@
+{
+  "name": "calculator-cli",
+  "version": "1.0.0",
+  "description": "Calculadora básica en Node.js - Primer proyecto de aprendizaje",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["calculator", "cli", "learning"],
+  "author": "Tu Nombre",
+  "license": "MIT"
+}
